@@ -11,8 +11,6 @@ export default function SpaceDetailsScreen({ route, navigation }) {
       <View style={styles.info}>
         <Text style={styles.label}>Descrição</Text>
         <Text style={styles.value}>{space.descricao || 'Não há descrição cadastrada para este espaço.'}</Text>
-        <Text style={styles.label}>Localização</Text>
-        <Text style={styles.value}>{space.localizacao || 'Não informada'}</Text>
         <Text style={styles.label}>Capacidade</Text>
         <Text style={styles.value}>{space.capacidade || 'Não informada'} pessoas</Text>
         <Text style={styles.label}>Orientações</Text>

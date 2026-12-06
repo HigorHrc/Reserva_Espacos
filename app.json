@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Reserva Escolar",
+    "slug": "reserva-escolar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "br.edu.ifsertao.reservaescolar",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "extra": {
+      "eas": { 
+        "projectId": "9dc62afd-52dd-49f6-b7ff-67e87dd1fd7b"
+      }
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}

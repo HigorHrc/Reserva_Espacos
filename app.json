@@ -2,11 +2,12 @@
   "expo": {
     "name": "Reserva Escolar",
     "slug": "reserva-escolar",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "android": {
+      "versionCode": 2,
       "package": "br.edu.ifsertao.reservaescolar",
       "adaptiveIcon": {
         "foregroundImage": "./assets/icon.png",

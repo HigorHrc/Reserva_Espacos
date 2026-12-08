@@ -28,7 +28,7 @@ function Root() {
 
   return (
     <NavigationContainer>
-      <StatusBar style="light" backgroundColor={colors.primary} translucent={false}/>
+      <StatusBar style="light" backgroundColor={colors.primaryDeep} translucent={false}/>
       {user ? <MainTabs /> : <AuthStack />}
     </NavigationContainer>
   );

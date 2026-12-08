@@ -11,12 +11,12 @@ const Stack = createNativeStackNavigator();
 export default function AuthStack() {
   return (
     <SafeAreaView
-      style={{ flex: 1, backgroundColor: colors.primary }}
+      style={{ flex: 1, backgroundColor: colors.primaryDeep }}
       edges={['top']}
     >
       <Stack.Navigator
         screenOptions={{
-          headerStyle: { backgroundColor: colors.primary },
+          headerStyle: { backgroundColor: colors.primaryDeep },
           headerTintColor: '#fff',
           headerTitleStyle: { fontWeight: '700' },
           contentStyle: { backgroundColor: colors.background }

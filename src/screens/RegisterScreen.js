@@ -46,8 +46,8 @@ export default function RegisterScreen() {
 }
 
 const styles = StyleSheet.create({
-  container: { padding: 22, flexGrow: 1, backgroundColor: colors.background },
-  title: { fontSize: 25, fontWeight: '800', color: colors.primaryDark, marginBottom: 7 },
+  container: { padding: 22, paddingTop: 28, flexGrow: 1, backgroundColor: colors.background },
+  title: { fontSize: 27, fontWeight: '900', color: colors.primaryDark, marginBottom: 7 },
   subtitle: { color: colors.muted, lineHeight: 20, marginBottom: 22 },
   label: { fontWeight: '700', color: colors.text, marginBottom: 8 },
   choiceRow: { paddingVertical: 8 },

@@ -13,7 +13,8 @@ import { colors } from '../styles/theme';
 
 export default function AgendaScreen() {
     const [items, setItems] = useState([]);
-    const hoje = new Date().toISOString().split('T')[0];
+    const agora = new Date();
+    const hoje = `${agora.getFullYear()}-${String(agora.getMonth() + 1).padStart(2, '0')}-${String(agora.getDate()).padStart(2, '0')}`;
     useEffect(() => {
         const unsubscribe = subscribeToAllReservations(
             setItems,
@@ -77,11 +78,11 @@ const styles = StyleSheet.create({
     container: {
         flex: 1,
         backgroundColor: colors.background,
-        padding: 16
+        padding: 18
     },
     title: {
         fontSize: 23,
-        fontWeight: '800',
+        fontWeight: '900',
         color: colors.primaryDark
     },
     subtitle: {
@@ -100,10 +101,10 @@ const styles = StyleSheet.create({
     },
     card: {
         backgroundColor: '#fff',
-        borderRadius: 15,
+        borderRadius: 18,
         borderWidth: 1,
         borderColor: colors.border,
-        padding: 16,
+        padding: 18,
         marginBottom: 13
     },
     row: {

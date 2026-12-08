@@ -49,10 +49,10 @@ export default function MyReservationsScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, padding: 16, backgroundColor: colors.background },
+  container: { flex: 1, padding: 18, paddingTop: 22, backgroundColor: colors.background },
   intro: { color: colors.muted, marginBottom: 14, lineHeight: 20 },
   empty: { color: colors.muted, textAlign: 'center', marginTop: 40 },
-  card: { backgroundColor: '#fff', borderRadius: 15, borderWidth: 1, borderColor: colors.border, padding: 16, marginBottom: 12 },
+  card: { backgroundColor: '#fff', borderRadius: 18, borderWidth: 1, borderColor: colors.border, padding: 17, marginBottom: 12 },
   row: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8 },
   name: { color: colors.text, fontSize: 16, fontWeight: '800', flex: 1 },
   status: { color: colors.success, backgroundColor: '#E7F3EA', paddingHorizontal: 9, paddingVertical: 5, borderRadius: 20, fontSize: 10, fontWeight: '800' },

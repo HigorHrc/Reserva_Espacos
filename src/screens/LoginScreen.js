@@ -46,9 +46,9 @@ export default function LoginScreen({ navigation }) {
 const styles = StyleSheet.create({
   container: { flexGrow: 1, justifyContent: 'center', padding: 22, backgroundColor: colors.background },
   brand: { alignItems: 'center', marginBottom: 28 },
-  title: { color: colors.primaryDark, fontSize: 27, fontWeight: '800' },
+  title: { color: colors.primaryDark, fontSize: 29, fontWeight: '900' },
   subtitle: { color: colors.muted, textAlign: 'center', marginTop: 7, lineHeight: 20 },
-  panel: { backgroundColor: '#fff', padding: 20, borderRadius: 18, borderWidth: 1, borderColor: colors.border },
+  panel: { backgroundColor: '#fff', padding: 20, borderRadius: 22, borderWidth: 1, borderColor: colors.border },
   heading: { color: colors.text, fontSize: 21, fontWeight: '800' },
   helper: { color: colors.muted, marginTop: 5, marginBottom: 20, lineHeight: 19 },
   footer: { textAlign: 'center', color: colors.muted, marginTop: 22, fontSize: 12 }

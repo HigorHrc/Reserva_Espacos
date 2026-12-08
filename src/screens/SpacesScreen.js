@@ -38,8 +38,8 @@ export default function SpacesScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, padding: 16, backgroundColor: colors.background },
+  container: { flex: 1, padding: 18, paddingTop: 22, backgroundColor: colors.background },
   center: { flex: 1, justifyContent: 'center', alignItems: 'center' },
-  intro: { color: colors.muted, lineHeight: 20, marginBottom: 16 },
+  intro: { color: colors.muted, lineHeight: 21, marginBottom: 18, fontSize: 13 },
   empty: { color: colors.muted, textAlign: 'center', marginTop: 30, lineHeight: 21, paddingHorizontal: 15 }
 });

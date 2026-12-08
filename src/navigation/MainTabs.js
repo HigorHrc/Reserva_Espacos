@@ -21,12 +21,12 @@ const Stack = createNativeStackNavigator();
 function SpacesFlow() {
   return (
     <SafeAreaView
-      style={{ flex: 1, backgroundColor: colors.primary }}
+      style={{ flex: 1, backgroundColor: colors.primaryDeep }}
       edges={['top']}
     >
       <Stack.Navigator
         screenOptions={{
-          headerStyle: { backgroundColor: colors.primary },
+          headerStyle: { backgroundColor: colors.primaryDeep },
           headerTintColor: '#fff'
         }}
       >
@@ -55,12 +55,12 @@ function SpacesFlow() {
 function ReservationsFlow() {
   return (
     <SafeAreaView
-      style={{ flex: 1, backgroundColor: colors.primary }}
+      style={{ flex: 1, backgroundColor: colors.primaryDeep }}
       edges={['top']}
     >
       <Stack.Navigator
         screenOptions={{
-          headerStyle: { backgroundColor: colors.primary },
+          headerStyle: { backgroundColor: colors.primaryDeep },
           headerTintColor: '#fff'
         }}
       >
@@ -89,9 +89,13 @@ export default function MainTabs() {
         tabBarActiveTintColor: colors.primary,
         tabBarInactiveTintColor: colors.muted,
         tabBarStyle: {
-          height: 62 + insets.bottom,
-          paddingBottom: 8 + insets.bottom,
-          paddingTop: 7
+          height: 66 + insets.bottom,
+          paddingBottom: 9 + insets.bottom,
+          paddingTop: 8,
+          backgroundColor: '#FFFFFF',
+          borderTopColor: colors.border,
+          borderTopWidth: 1,
+          elevation: 12
         },
         tabBarLabelStyle: {
           fontSize: 11,
@@ -102,7 +106,7 @@ export default function MainTabs() {
             'Início': '⌂',
             'Espaços': '▦',
             'Agenda': '▤',
-            'Reservas': '▣'
+            'Reservas': '◷'
           };
 
           return (

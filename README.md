@@ -45,20 +45,24 @@ O aplicativo contempla diferentes ambientes da instituição, como:
 
 ## Integrantes
 
-- Ana Myrian
-- Maria Haydée
-- Ana Taylla
-- Emilly Lopes
 - Higor Raphael
+- Ana Myrian
 - Maria Mylenne
+- Ana Taylla
+- Maria Haydée
+- Emilly Lopes
 
 ## Imagens do aplicativo
 
-<img width="720" height="1600" alt="Screenshot_20261206_184055_Reserva Escolar" src="https://github.com/user-attachments/assets/1af23b14-f749-48ee-8041-90969d0bda8a" />
-<img width="720" height="1600" alt="Screenshot_20261206_184259_Reserva Escolar" src="https://github.com/user-attachments/assets/5d53f6aa-7033-4f67-8c40-878a92c12fba" />
-<img width="720" height="1600" alt="Screenshot_20261206_184255_Reserva Escolar" src="https://github.com/user-attachments/assets/2e98ac55-8fb3-4b6d-8a71-92e5c33e59a0" />
-<img width="720" height="1600" alt="Screenshot_20261206_184104_Reserva Escolar" src="https://github.com/user-attachments/assets/ed9c8ae0-93a4-4691-a4d3-6a598cee24d2" />
-<img width="720" height="1600" alt="Screenshot_20261206_184100_Reserva Escolar" src="https://github.com/user-attachments/assets/8d5567bf-1558-479f-91f7-5cc5f17838f7" />
+<img width="180" height="400" alt="Screenshot_20261207_211823_Reserva Escolar" src="https://github.com/user-attachments/assets/b6e57301-e24d-4724-824a-4bbec0dbf7df" />
+<img width="180" height="400" alt="Screenshot_20261207_211831_Reserva Escolar" src="https://github.com/user-attachments/assets/2d7d5440-c301-4d41-afbc-ef5468e7f0c3" />
+<img width="180" height="400" alt="Screenshot_20261207_211848_Reserva Escolar" src="https://github.com/user-attachments/assets/fc0b28ae-2555-401a-a2cd-f5129d831ed4" />
+<img width="180" height="400" alt="Screenshot_20261207_211905_Reserva Escolar" src="https://github.com/user-attachments/assets/acd5d4d3-f791-429f-b15c-518b3b72d32f" />
+<img width="180" height="400" alt="Screenshot_20261207_211932_Reserva Escolar" src="https://github.com/user-attachments/assets/66ba7f72-5ef8-4a56-bd8f-c3fb91a57418" />
+<img width="180" height="400" alt="Screenshot_20261207_211949_Reserva Escolar" src="https://github.com/user-attachments/assets/ba59c708-0972-4d9b-af8b-07cf15120990" />
+<img width="180" height="400" alt="Screenshot_20261207_211957_Reserva Escolar" src="https://github.com/user-attachments/assets/414b0d10-56c9-496c-a790-5f8e72460f12" />
+<img width="180" height="400" alt="Screenshot_20261207_212003_Reserva Escolar" src="https://github.com/user-attachments/assets/be02211f-4267-469b-83d4-773a25442a38" />
+<img width="180" height="400" alt="Screenshot_20261207_212009_Reserva Escolar" src="https://github.com/user-attachments/assets/0e4b24ee-ef88-42aa-a677-4fbea095354a" />
 
 
 ## Como executar o projeto
